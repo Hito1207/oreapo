@@ -1,0 +1,87 @@
+header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    box-shadow: 8px 1px 3px 3px rgb(240, 240, 240);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.meun li {
+    display: inline-flex;
+    justify-content: space-around;
+    padding: 10px 20px;
+    margin: 10px;
+}
+
+section {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+section h2{
+    width: 500px;
+}
+
+section img {
+    height: 120%;
+    width: 30%;
+}
+
+.item {
+    width: 350px;
+    border: 1px solid grey;
+    border-radius: 10px;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.item h3,
+p {
+    margin: 20px;
+}
+
+.item .btn {
+    font-weight: bold;
+    padding: 20px;
+    border: 1px solid grey;
+    border-radius: 50px;
+    width: 180px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.products {
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 0px auto;
+}
+
+.clear {
+    clear: both;
+}
+
+.clearfix::after {
+    content: " ";
+    display: block;
+    clear: both;
+}
+
+footer {
+    text-align: center;
+}
